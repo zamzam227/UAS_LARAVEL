@@ -17,7 +17,18 @@ class User extends Authenticatable
     public const ROLE_SELLER = 'penjual';
     public const ROLE_ADMIN = 'admin';
 
-    protected $fillable = ['name', 'email', 'password', 'role'];
+
+    protected $fillable = [
+        'name',
+        'email',
+        'password',
+        'role',
+        'phone',
+        'city',
+        'bio',
+        'avatar_path'
+    ];
+
 
     protected $hidden = ['password', 'remember_token'];
 
@@ -51,8 +62,18 @@ class User extends Authenticatable
     }
 
     /** Data ringkas untuk frontend (window.JB_USER). */
+
     public function toClient(): array
     {
-        return ['id' => $this->id, 'name' => $this->name, 'email' => $this->email, 'role' => $this->role];
+        return [
+            'id' => $this->id,
+            'name' => $this->name,
+            'email' => $this->email,
+            'role' => $this->role,
+            'avatar' => $this->avatar_path
+                ? asset('storage/' . $this->avatar_path)
+                : null,
+        ];
     }
+
 }

@@ -92,3 +92,102 @@ footer{background:#111827;color:rgba(255,255,255,.6)}
 .bubble.theirs{background:#fff;border:1px solid #E5E7EB;border-bottom-left-radius:.25rem}
 .bubble .meta{font-size:.68rem;opacity:.7;margin-top:.2rem;text-align:right}
 .bubble .offer{display:inline-block;margin-bottom:.35rem;padding:.2rem .6rem;border-radius:.6rem;font-weight:700;background:var(--jb-gold);color:#111827;white-space:normal}
+
+/* bagian profil pengguna */
+
+.profile-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.profile-card {
+    border: 1px solid #E5E7EB;
+    border-radius: 16px;
+    background: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    overflow: hidden;
+}
+
+.profile-avatar-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-avatar {
+    width: 135px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #F3F4F6;
+}
+
+.profile-avatar-placeholder {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    background: var(--jb-red);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.5rem;
+    font-weight: 800;
+    font-family: 'Syne', sans-serif;
+    border: 5px solid #F3F4F6;
+}
+
+.profile-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 0;
+    border-bottom: 1px solid #F3F4F6;
+}
+
+.profile-info-item span {
+    font-size: 0.8rem;
+    color: #6B7280;
+}
+
+.profile-info-item strong {
+    font-size: 0.95rem;
+    color: #111827;
+    font-weight: 600;
+}
+
+.profile-card .card-header {
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.profile-card .form-control {
+    padding: 11px 13px;
+    border-radius: 9px;
+}
+
+.profile-card textarea {
+    resize: vertical;
+}
+
+.profile-card .btn-primary {
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+@media (max-width: 767px) {
+    .profile-avatar {
+        width: 110px;
+        height: 110px;
+    }
+
+    .profile-avatar-placeholder {
+        width: 110px;
+        height: 110px;
+        font-size: 2.8rem;
+    }
+
+    .profile-card .card-body {
+        padding: 20px !important;
+    }
+}
+

@@ -36,6 +36,12 @@
                   <span class="badge text-bg-{{ auth()->user()->role === 'pembeli' ? 'info' : 'warning' }}">{{ auth()->user()->role }}</span>
                 </h6>
               </li>
+               <!-- MENU PROFIL -->
+              <li>
+        <a class="dropdown-item" href="{{ route('profile.show') }}">
+            👤 Profil Saya
+          </a>
+      </li>
               @if (auth()->user()->isSeller())
                 <li><a class="dropdown-item" href="{{ route('dashboard') }}">📊 Dashboard Penjual</a></li>
                 <li><a class="dropdown-item" href="{{ route('sell') }}">➕ Pasang Iklan</a></li>
