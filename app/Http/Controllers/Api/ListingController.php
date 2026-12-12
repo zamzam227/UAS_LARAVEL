@@ -16,7 +16,7 @@ use Throwable;
 
 class ListingController extends Controller
 {
-    /** Katalog publik: hanya iklan berstatus Aktif. */
+    /** Katalog publik: hanya iklan yang berstatus Aktif. */
     public function index(): JsonResponse
     {
         $listings = Listing::active()->with(['images', 'user'])->latest()->get();

@@ -30,7 +30,8 @@
                         <div class="profile-avatar-wrapper">
 
                             @if($user->avatar_path)
-                                <img src="{{ asset('storage/' . $user->avatar_path) }}" class="profile-avatar" alt="Foto Profil">
+                                <img src="{{ asset('storage/' . $user->avatar_path) }}" class="profile-avatar"
+                                    alt="Foto Profil">
                             @else
                                 <div class="profile-avatar-placeholder">
                                     {{ mb_strtoupper(mb_substr($user->name, 0, 1)) }}
